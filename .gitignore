@@ -211,6 +211,7 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+
 # PyPI configuration file
 .pypirc
 
@@ -221,7 +222,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-__pycache__/
 *.py[cod]
 .venv/
 vfs.json
